@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enciclopédia dos Triângulos</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <img id="logo" src="image/image-removebg-preview (2).png" alt="Logo Enciclopédia dos Triângulos">
+      
+      <nav>
+        <ul>
+          <li><a href="#lados">CLASSIFICAÇÃO POR LADOS</a></li>
+          <li><a href="#angulos">CLASSIFICAÇÃO POR ÂNGULOS</a></li>
+          <li><a href="#formulas">FÓRMULAS E CÁLCULOS</a></li>
+          <li><a href="#gerador">GERADOR DE PROBLEMAS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section id="lados">
+      <h2>Classificação por Lados</h2>
+      <div class="cards">
+        <a href="https://www.todamateria.com.br/triangulo-equilatero/" class="card" target="_blank">
+          <h3>Equilátero</h3>
+          <img src="image/equilatero.webp" alt="Triângulo Equilátero">
+          <p>Todos os lados são iguais.</p>
+          <p><small>Clique para saber mais</small></p>
+        </a>
+        <a href="https://www.todamateria.com.br/triangulo-isosceles/" class="card" target="_blank">
+          <h3>Isósceles</h3>
+          <img src="image/triangulo-isosceles.webp" alt="Triângulo Isósceles">
+          <p>Possui dois lados iguais.</p>
+          <p><small>Clique para saber mais</small></p>
+        </a>
+        <a href="https://www.todamateria.com.br/triangulo-escaleno/" class="card" target="_blank">
+          <h3>Escaleno</h3>
+          <img src="image/triangulo-escaleno-3-1.png" alt="Triângulo Escaleno">
+          <p>Todos os lados diferentes.</p>
+          <p><small>Clique para saber mais</small></p>
+        </a>
+      </div>
+    </section>
+
+    <section id="angulos">
+      <h2>Classificação por Ângulos</h2>
+      <div class="cards">
+        <a href="https://www.todamateria.com.br/triangulo-acutangulo/" class="card" target="_blank">
+          <h3>Acutângulo</h3>
+          <img src="image/triangulo-acutangulo.webp" alt="Triângulo Acutângulo">
+          <p>Todos os ângulos menores que 90°.</p>
+          <p><small>Clique para saber mais</small></p>
+        </a>
+        <a href="https://www.todamateria.com.br/triangulo-retangulo/" class="card" target="_blank">
+          <h3>Retângulo</h3>
+          <img src="image/triangulo-retangulo1.webp" alt="Triângulo Retângulo">
+          <p>Possui um ângulo de 90°.</p>
+          <p><small>Clique para saber mais</small></p>
+        </a>
+        <a href="https://www.todamateria.com.br/triangulo-obtusangulo/" class="card" target="_blank">
+          <h3>Obtusângulo</h3>
+          <img src="image/triangulo-obtusangulo.webp" alt="Triângulo Obtusângulo">
+          <p>Possui um ângulo maior que 90°.</p>
+          <p><small>Clique para saber mais</small></p>
+        </a>
+      </div>
+    </section>
+
+    <section id="formulas">
+      <h2>Fórmulas Básicas</h2>
+      
+      <div class="card formulas">
+        <h3>Fórmulas Visuais</h3>
+        <div class="formulas-container">
+            
+            <div class="formula-item">
+                <img src="image/area triangulo.webp" alt="Fórmula da Área do Triângulo">
+                <p>Fórmula da Área do Triângulo</p>
+            </div>
+            
+            <div class="formula-item">
+                <img src="image/perimetrotriangulo.webp" alt="Fórmula do Perímetro do Triângulo">
+                <p>Fórmula do Perímetro do Triângulo</p>
+            </div>
+            
+            <div class="formula-item">
+                <img src="image/formula-teorema-pitagoras.webp" alt="Teorema de Pitágoras">
+                <p>Teorema de Pitágoras</p>
+            </div>
+            
+        </div>
+      </div>
+    </section>
+
+    <section class="problem-generator" id="gerador">
+      <h2>Gerador de Problemas Customizados</h2>
+      <p>Escolha o nível de dificuldade e o tipo de triângulo para gerar um desafio e testar seus conhecimentos.</p>
+    
+      <div class="generator-form">
+        <label for="nivel">Nível:</label>
+        <select id="nivel">
+          <option value="facil">Fácil</option>
+          <option value="medio">Médio</option>
+          <option value="dificil">Difícil</option>
+        </select>
+    
+        <label for="tipo">Tipo:</label>
+        <select id="tipo">
+          <option value="equilatero">Equilátero</option>
+          <option value="isoceles">Isósceles</option>
+          <option value="escaleno">Escaleno</option>
+          <option value="retangulo">Retângulo</option>
+        </select>
+    
+        <button id="gerarProblema">Gerar Problema</button>
+      </div>
+    
+      <div class="problema-resultado" id="problemaResultado"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <h2>Deixe seu Feedback</h2>
+      <form id="feedbackForm">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Digite seu comentário"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+      <p>&copy; 2025 Enciclopédia dos Triângulos</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
